@@ -1,6 +1,7 @@
 package com.FirsovaAlekseeva.grade_clicker_firsovaalekseeva
 
 import android.os.Bundle
+import android.util.Log
 import android.view.SurfaceControl
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -38,9 +39,41 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.FirsovaAlekseeva.grade_clicker_firsovaalekseeva.data.Datasource
 
+private const val TAG="MainActivity"
 class MainActivity : ComponentActivity() {
+    override fun onStart() {
+        super.onStart()
+        Log.d(TAG,"onStart Called")
+    }
+
+    override fun onResume() {
+        super.onResume()
+        Log.d(TAG,"onResume Called")
+    }
+
+    override fun onRestart() {
+        super.onRestart()
+        Log.d(TAG,"onRestart Called")
+    }
+
+    override fun onPause() {
+        super.onPause()
+        Log.d(TAG,"onPause Called")
+    }
+
+    override fun onStop() {
+        super.onStop()
+        Log.d(TAG,"onStop Called")
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        Log.d(TAG,"onDestory Called")
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Log.d(TAG, "onCreate Called")
         enableEdgeToEdge()
         setContent {
             Grade_Clicker_FirsovaAlekseevaTheme {
